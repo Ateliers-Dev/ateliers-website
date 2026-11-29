@@ -2,6 +2,14 @@
 
 This website is built using [Docusaurus](https://docusaurus.io/), a modern static website generator.
 
+## Content and development documents
+
+Store Markdown and MDX pages published by Docusaurus in `content/`. The docs plugin reads from that directory and keeps the existing `/docs/...` URLs.
+
+Use `docs/` for internal development, design, implementation, and operations documents. The docs plugin does not read from `docs/`. Both directories are part of this public repository and must not contain secrets or other confidential information.
+
+See [AGENTS.md](AGENTS.md) for the repository conventions and [docs/README.md](docs/README.md) for the internal document index.
+
 ## Installation
 
 ```bash

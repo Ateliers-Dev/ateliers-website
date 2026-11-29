@@ -31,6 +31,7 @@ const config: Config = {
       'classic',
       {
         docs: {
+          path: 'content',
           sidebarPath: './sidebars.ts',
           editUrl: 'https://github.com/Ateliers-Dev/ateliers-website/edit/main/',
         },
