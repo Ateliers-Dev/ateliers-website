@@ -1,12 +1,12 @@
 # AGENTS.md
 
 > 作成日: 2026-11-13
-> 更新日: 2026-11-24
-> 作成者: Yuu503
+> 更新日: 2026-11-30
+> 作成者: Yuu503, Codex
 
 ## 開発ドキュメント規約の参照
 
-Ateliers の共通文書規約は、[ドキュメント作成ガイドライン](docs/development-guidelines/documentation-guidelines.md) を参照してください。このリポジトリに明示的な文書規約・取り決めがある場合は、その取り決めを共通規約より上位として扱い、共通規約をこのリポジトリ向けにオーバーライドできます。
+Ateliers の共通文書規約は、[ドキュメント作成ガイドライン](content/development-guidelines/documentation-guidelines.md) を参照してください。このリポジトリに明示的な文書規約・取り決めがある場合は、その取り決めを共通規約より上位として扱い、共通規約をこのリポジトリ向けにオーバーライドできます。
 Web から共通規約を参照できない場合は、このリポジトリの `AGENTS.md` と関連するローカル文書に従います。必要な判断がローカル文書にもない場合は、推測で決めず、不足と影響を報告してください。
 
 ## 言語と表記
@@ -20,7 +20,9 @@ Issue のタイトルと本文は、原則として日本語で記述します�
 ## ルートREADME
 
 リポジトリルートの README は仕様書ではなく、リポジトリの概要を簡潔に伝える文書です。初めて訪れた人にも分かる説明を優先し、長文化させません。
-詳細な使い方、仕様、運用手順は docs/ に置き、ルート README からリンクします。
+開発・設計・実装・運用の詳細文書は `docs/` に置き、ルート README からリンクします。Docusaurus で公開する Markdown / MDX は `content/` に置きます。
+
+`docs/` は Docusaurus のサイト生成対象に含めません。`content/` は Web 公開用コンテンツの原本です。主題が開発に関係する場合も、公開する目的の文書は `content/` に置きます。両フォルダとも公開リポジトリ内にあるため、秘密情報や非公開情報を含めてはいけません。
 
 ## 目的
 
@@ -36,7 +38,7 @@ AI エージェントは、既存のサイト運営方針、アーキテクチ�
 
 サイトのコンテンツや構造を作成・変更・再編成・削除する前に、必ず以下のドキュメントを確認してください。
 
-**[Website Management](docs/development-guidelines/website-management.md)**
+**[Website Management](content/development-guidelines/website-management.md)**
 
 このドキュメントを、以下の事項に関する正式な方針の参照先とします。
 
@@ -56,11 +58,11 @@ AI エージェントが、これらの方針を独自に再定義してはい�
 
 ## ドキュメント索引
 
-文書の配置と主な参照先を確認する場合は、[docs/README.md](docs/README.md) を索引として参照してください。索引は文書を探すための案内であり、方針や仕様の原本ではありません。作業上の判断では、索引から該当する原本を開いて確認してください。
+文書の配置と主な参照先を確認する場合は、[docs/README.md](docs/README.md) を索引として参照してください。公開コンテンツの索引は `content/` の相対構造とサイドバーを確認してください。索引は案内であり、方針や仕様の原本ではありません。作業上の判断では、該当する原本を開いて確認してください。
 
 ## 文書の粒度
 
-文書や作業報告では、読者と目的に合わせて情報の粒度と提示順を選びます。管理者向け概要は判断・リスク・次工程を先に示し、仕様や実装の詳細を代替しないよう原本へリンクします。共通基準は [ドキュメント作成ガイドライン](docs/development-guidelines/documentation-guidelines.md) を参照し、このファイルへ重複した規約を増やしません。継続改善の知見を記録・再評価するときは、[継続的改善ガイドライン](docs/development-guidelines/technical-policies/continuous-improvement-guidelines.md)を参照します。
+文書や作業報告では、読者と目的に合わせて情報の粒度と提示順を選びます。管理者向け概要は判断・リスク・次工程を先に示し、仕様や実装の詳細を代替しないよう原本へリンクします。共通基準は [ドキュメント作成ガイドライン](content/development-guidelines/documentation-guidelines.md) を参照し、このファイルへ重複した規約を増やしません。継続改善の知見を記録・再評価するときは、[継続的改善ガイドライン](content/development-guidelines/technical-policies/continuous-improvement-guidelines.md)を参照します。
 
 ## 2. ドキュメントの責務
 
@@ -83,9 +85,10 @@ AI エージェントが、これらの方針を独自に再定義してはい�
 
 サイトに掲載する文書は、Website Management の分類と対象読者に従って配置してください。
 
-- Ateliers-Dev 全体で使う方針・ガイドラインは `docs/development-guidelines/` に置きます。
-- Ateliers-Dev の活動概要やメンバー紹介は `docs/about/` に置きます。
-- 共通の開発計画テンプレートや記入例は `docs/development-guidelines/technical-policies/templates/` に置きます。
+- Web 公開する Ateliers-Dev 全体の方針・ガイドラインは `content/development-guidelines/` に置きます。
+- Web 公開する Ateliers-Dev の活動概要やメンバー紹介は `content/about/` に置きます。
+- Web 公開する共通の開発計画テンプレートや記入例は `content/development-guidelines/technical-policies/templates/` に置きます。
+- Web に公開しない開発・設計・実装・運用文書は `docs/` に置きます。
 - プロジェクト固有の要求、計画、作業報告、課題の記録は、そのプロジェクトの原本管理先を優先します。GitHub Issue は GitHub の Issue を原本とし、サイトに同じ内容を重複掲載しません。
 - サイト上に新しい文書分類やフォルダを設ける前に、Website Management の既存分類で扱えるか確認します。空の分類フォルダは作成しません。
 - 各フォルダの `README.md` に格納対象を簡潔に記載します。文書の種類や分類基準を追加・変更した場合は、該当する README も更新します。
@@ -131,7 +134,7 @@ Website Management に記載されたサイト構造は参考例です。
 
 ### 理念と目標の参照
 
-Ateliers の理念と目標に関する正式な原本は、`docs/development-guidelines/philosophy.md` です。`docs/about/overview.md` は人間向けの概要であり、詳細な定義や判断条件の代わりには使用しません。
+Ateliers の理念と目標に関する正式な原本は、`content/development-guidelines/philosophy.md` です。`content/about/overview.md` は人間向けの概要であり、詳細な定義や判断条件の代わりには使用しません。
 
 理念、目標、活動姿勢の解釈や、それらに関係する文書の作成・修正を行う場合は、詳細原本を参照してください。概要や他の文書へ内容を要約・転載する場合は、元の意図、適用範囲、判断条件、例外事項を保持してください。
 

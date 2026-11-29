@@ -35,6 +35,9 @@ jobs:
       - name: Build website
         run: npm run build
 
+      - name: Verify content and internal document separation
+        run: npm run verify:content-separation
+
       - name: Upload Pages artifact
         if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v3

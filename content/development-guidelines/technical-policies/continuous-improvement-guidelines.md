@@ -6,7 +6,7 @@ description: 発見した問題と改善の知識を記録し、必要なとき�
 # 継続的改善ガイドライン
 
 > 作成日: 2026-11-24
-> 更新日: 2026-11-24
+> 更新日: 2026-11-30
 > 作成者: Codex
 
 ## 目的と適用範囲
@@ -73,4 +73,4 @@ GitHub Issue は担当、優先度、進捗、完了を管理するタスクで�
 - [開発プロセスガイドライン](./development-process-guidelines.md)
 - [レビュー工程と品質判定の共通方針](./review-process-guidelines.md)
 - [AGENTS.md 作成ガイドライン](./agent-instructions-guidelines.md)
-- [継続的改善の記録一覧](../continuous-improvement/README.md)
+- [継続的改善の記録一覧](../continuous-improvement/documentation-and-reporting-granularity-2026.md)
