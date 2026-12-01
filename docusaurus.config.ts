@@ -5,8 +5,6 @@ import type * as Preset from '@docusaurus/preset-classic';
 const config: Config = {
   title: 'Ateliers',
   tagline: 'For a Better Future. — より良い未来のために。',
-  favicon: 'img/favicon.ico',
-
   future: {
     v4: true,
   },
@@ -16,6 +14,27 @@ const config: Config = {
   baseUrl: '/',
   organizationName: 'Ateliers-Dev',
   projectName: 'ateliers-website',
+
+  headTags: [
+    {
+      tagName: 'link',
+      attributes: {
+        rel: 'icon',
+        type: 'image/svg+xml',
+        href: '/img/brand/favicon-light.svg',
+        media: '(prefers-color-scheme: light)',
+      },
+    },
+    {
+      tagName: 'link',
+      attributes: {
+        rel: 'icon',
+        type: 'image/svg+xml',
+        href: '/img/brand/favicon-dark.svg',
+        media: '(prefers-color-scheme: dark)',
+      },
+    },
+  ],
 
   onBrokenLinks: 'throw',
   markdown: {
@@ -50,10 +69,10 @@ const config: Config = {
       respectPrefersColorScheme: false,
     },
     navbar: {
-      title: 'ateliers.dev',
       logo: {
-        alt: 'Ateliers logo',
-        src: 'img/logo.svg',
+        alt: 'Ateliers',
+        src: 'img/brand/ateliers-combination-light.svg',
+        srcDark: 'img/brand/ateliers-combination-dark.svg',
       },
       items: [
         {
@@ -104,3 +123,4 @@ const config: Config = {
 };
 
 export default config;
+
