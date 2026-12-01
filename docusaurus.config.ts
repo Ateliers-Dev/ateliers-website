@@ -117,7 +117,7 @@ const config: Config = {
           ],
         },
       ],
-      copyright: `Copyright © \${new Date().getFullYear()} Ateliers-Dev.`,
+      copyright: `Copyright © ${new Date().getFullYear()} Ateliers-Dev.`,
     },
     prism: {
       theme: prismThemes.github,
