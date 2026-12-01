@@ -88,6 +88,12 @@ const config: Config = {
           position: 'left',
         },
         {
+          type: 'docSidebar',
+          sidebarId: 'projectKnowledgeSidebar',
+          label: 'Project Knowledge',
+          position: 'left',
+        },
+        {
           href: 'https://github.com/Ateliers-Dev',
           label: 'GitHub',
           position: 'right',
@@ -111,7 +117,7 @@ const config: Config = {
           ],
         },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} Ateliers-Dev.`,
+      copyright: \`Copyright © \${new Date().getFullYear()} Ateliers-Dev.\`,
     },
     prism: {
       theme: prismThemes.github,
