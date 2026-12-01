@@ -27,15 +27,15 @@ PoC では、Sleet で登録したパッケージを NuGet v3 フィードから
 <!-- NuGet.config の例。正式版の URL が決まるまで追加しない -->
 <configuration>
   <packageSources>
-    <add key="Ateliers" value="<正式版で案内されるフィードURL>" />
+    <add key="Ateliers" value="正式版の案内で置き換える" />
   </packageSources>
 </configuration>
 ```
 
-フィードを登録後、通常の NuGet 依存関係としてパッケージ ID と版を指定します。
+フィードを登録後、正式版の案内でパッケージ ID と版を確認し、環境変数 `PACKAGE_ID` と `PACKAGE_VERSION` に設定して実行します。
 
 ```sh
-dotnet add package <PackageId> --version <Version>
+dotnet add package "$PACKAGE_ID" --version "$PACKAGE_VERSION"
 dotnet restore
 ```
 
