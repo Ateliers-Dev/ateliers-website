@@ -88,6 +88,12 @@ const config: Config = {
           position: 'left',
         },
         {
+          type: 'docSidebar',
+          sidebarId: 'projectKnowledgeSidebar',
+          label: 'Project Knowledge',
+          position: 'left',
+        },
+        {
           href: 'https://github.com/Ateliers-Dev',
           label: 'GitHub',
           position: 'right',
