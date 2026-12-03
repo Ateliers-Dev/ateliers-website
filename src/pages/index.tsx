@@ -9,13 +9,18 @@ import customConfig from '../../customConfig';
 
 function HomepageHeader(): ReactNode {
   const {siteConfig} = useDocusaurusContext();
-  const titleImg = require('@site/static/img/webp/ateliers-dev-main-title.webp').default;
+  const titleImg = require('@site/static/img/webp/ateliers-dev-brand-card.webp').default;
 
   return (
     <header className={clsx('hero hero--primary', styles.heroBanner)}>
       <div className={styles.topContainer}>
         <div className={styles.image}>
-          <img src={titleImg} alt="Ateliers" />
+          <img
+            src={titleImg}
+            alt="Ateliers のブランドカード。緑に囲まれたアトリエと ateliers.dev"
+            width={1774}
+            height={887}
+          />
         </div>
         <div className={styles.topTitleContent}>
           <h1>{siteConfig.title}</h1>
@@ -41,3 +46,4 @@ export default function Home(): ReactNode {
     </Layout>
   );
 }
+
