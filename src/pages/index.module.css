@@ -56,7 +56,7 @@
   width: 100%;
   max-width: 600px;
   height: auto;
-  clip-path: inset(3.2% 1.4% 4.8% 1.4% round 6% / 12%);
+  clip-path: inset(4% 2.2% 5.8% 2.2% round 5% / 11%);
 }
 
 @media screen and (max-width: 996px) {
